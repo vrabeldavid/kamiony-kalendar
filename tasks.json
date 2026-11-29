@@ -475,111 +475,103 @@
   "id": "k160"
  },
  {
-  "date": "2026-11-21",
-  "start": "15:30",
-  "end": "15:45",
-  "id": "k214",
-  "title": "Marketing: WhatsApp Business",
-  "desc": "- Nainštaluj WhatsApp Business s číslom, ktoré dávaš firmám. Do profilu daj logo, krátky popis a oblasť Michalovce a okolie. Ak máš na tom čísle súkromný WhatsApp, Business ho prevezme aj s chatmi.\n- Všetky profily zakladaj na firemný e-mail vydrhnute.sk@gmail.com, nie na súkromný. Doménu vydrhnute.sk kúpime až s webom.\nLogo: iCloud Drive › Vydrhnute › Marketing › logo › v3-canva › profilovka.png"
- },
- {
-  "date": "2026-11-21",
-  "start": "15:45",
-  "end": "16:45",
-  "id": "k215",
-  "title": "Marketing: Facebook stránka a Instagram",
-  "desc": "- Facebook: vytvor stránku Vydrhnuté. Text skopíruj z iCloud Drive › Vydrhnute › Marketing › mozog-znacky › 05-texty.md (časť Facebook stránka). Profilovka: profilovka.png, titulka: facebook-titulka.png (oboje v iCloud Drive › Vydrhnute › Marketing › logo › v3-canva).\n- Instagram: firemný účet s rovnakým menom ako všade (napr. vydrhnute.sk, ak je voľné) a prepoj ho s Facebook stránkou, aby si mohol postovať naraz.\n- Uverejni prvý post z 05-texty.md (časť Prvé 3 posty na Facebook).\n- Tón seriózny, o štúdiu nepíš."
- },
- {
-  "date": "2026-11-21",
-  "start": "16:45",
-  "end": "17:15",
-  "id": "k216",
-  "title": "Marketing: TikTok",
-  "desc": "- Založ firemný TikTok s rovnakým menom ako Instagram, rovnakou profilovkou a popisom.\n- Prvé video natoč pri čistení (pred a po), stačí 15 sekúnd.\n- TikTok je skôr pre súkromných ľudí a tepovanie. Firmy ťa tam hľadať nebudú, tie získaš hovormi."
- },
- {
-  "date": "2026-11-21",
-  "start": "17:30",
-  "end": "18:15",
-  "title": "Profil firmy na Google Maps",
-  "desc": "Založ firemný profil Vydrhnuté na Google Maps: telefón, oblasť pôsobenia (Michalovce a okolie, adresu skry), služby a ceny.\nText: iCloud Drive › Vydrhnute › Marketing › mozog-znacky › 05-texty.md (časť Google profil firmy). Profilovka: iCloud Drive › Vydrhnute › Marketing › logo › v3-canva › profilovka.png.\nGoogle môže chcieť overenie, to trvá aj pár dní. Pomôže, keď si ťa dispečer po hovore vyhľadá.",
-  "id": "k156"
- },
- {
-  "date": "2026-11-24",
+  "date": "2026-11-30",
   "start": "09:00",
   "end": "09:30",
   "title": "Nácvik scenára hovoru nahlas",
-  "desc": "Pred prvými hovormi nacvič scenár hovoru nahlas (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Aspoň 5x nahlas, nahraj sa na mobil a vypočuj si to.\n- Otázku „Kedy máte autá v areáli?“ daj hneď na začiatok.\n- Ponúkni najprv interiér kabín.\n- Námietky: Máme to vyriešené, Koľko to stojí, Pošlite to mailom, Kto zaplatí škodu.",
+  "desc": "Pred prvými hovormi nacvič scenár hovoru nahlas (Vydrhnute/predaj/scenar-telefonat-univerzalny.pdf).\n- Aspoň 5x nahlas, nahraj sa na mobil a vypočuj si to.\n- Otázku „Kedy máte autá v areáli?“ daj hneď na začiatok.\n- Ponúkni najprv interiér kabín.\n- Námietky: Máme to vyriešené, Koľko to stojí, Pošlite to mailom, Kto zaplatí škodu.",
   "id": "k146"
  },
  {
-  "date": "2026-11-24",
+  "date": "2026-11-30",
   "start": "09:30",
   "end": "11:00",
   "title": "Hovory 1 až 10",
-  "desc": "10 hovorov podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Cieľ hovoru je dohodnúť krátku návštevu, nie predať.\n- Hneď na začiatku sa opýtaj: „Kedy máte autá v areáli?“\n- Ponúkni najprv interiér kabín (45 €, s tepovaním 70 €) a dodávok (30 €). Exteriér až od marca.\n- Poradie: stavebné firmy, firmy s dodávkami, autobusy, cestná technika, až potom medzinárodní dopravcovia.\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.\n- Ak ti dôjdu firmy zo zoznamu, volaj znova tým, čo nedvíhali, a doplň nové.",
+  "desc": "10 hovorov podľa scenára (Vydrhnute/predaj/scenar-telefonat-univerzalny.pdf).\n- Cieľ hovoru je dohodnúť krátku návštevu, nie predať.\n- Hneď na začiatku sa opýtaj: „Kedy máte autá v areáli?“\n- Ponúkni najprv interiér kabín (45 €, s tepovaním 70 €) a dodávok (30 €). Exteriér až od marca.\n- Čísla, poradie a stĺpce na zaškrtávanie: tabulka-firiem.xlsx, hárok „Hovory 24. 11.“.\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.\n- Ak ti dôjdu firmy zo zoznamu, volaj znova tým, čo nedvíhali, a doplň nové.",
   "id": "k162"
  },
  {
-  "date": "2026-11-24",
+  "date": "2026-11-30",
   "start": "11:15",
-  "end": "12:45",
-  "title": "Hovory 11 až 20",
-  "desc": "10 hovorov podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Cieľ hovoru je dohodnúť krátku návštevu, nie predať.\n- Hneď na začiatku sa opýtaj: „Kedy máte autá v areáli?“\n- Ponúkni najprv interiér kabín (45 €, s tepovaním 70 €) a dodávok (30 €). Exteriér až od marca.\n- Poradie: stavebné firmy, firmy s dodávkami, autobusy, cestná technika, až potom medzinárodní dopravcovia.\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.\n- Ak ti dôjdu firmy zo zoznamu, volaj znova tým, čo nedvíhali, a doplň nové.",
-  "id": "k164"
- },
- {
-  "date": "2026-11-24",
-  "start": "13:15",
-  "end": "15:15",
-  "id": "k218",
-  "title": "Fotky pred a po: interiér Octavie",
-  "desc": "Bez fotiek sú nové profily prázdne.\n- Vyčisti interiér svojej Octavie (vysávač a čistič interiéru stačia). Odfoť ho pred a po z rovnakého uhla a natoč aj krátke video na TikTok a Instagram.\n- Ak sa dá, pridaj ešte auto z rodiny alebo od kamaráta.\n- Fotky ulož do iCloud Drive › Vydrhnute › Marketing › fotky a pridaj ich na Google profil a Facebook."
- },
- {
-  "date": "2026-11-24",
-  "start": "15:30",
-  "end": "16:15",
+  "end": "12:00",
   "title": "Po hovoroch: tabuľka a ponuky",
   "desc": "Hneď po hovoroch:\n- Doplň tabuľku firiem (Stav, Ďalší krok, Dátum ďalšieho kroku).\n- Kto chcel ponuku e-mailom, pošli mu ju ešte dnes (vydrhnute-ponuka.pdf).\n- Dohodnutú návštevu napíš do projektu, pridám ti ju do kalendára.",
   "id": "k163"
  },
  {
-  "date": "2026-11-24",
-  "start": "16:15",
-  "end": "17:00",
-  "title": "Po hovoroch: tabuľka a ponuky",
-  "desc": "Hneď po hovoroch:\n- Doplň tabuľku firiem (Stav, Ďalší krok, Dátum ďalšieho kroku).\n- Kto chcel ponuku e-mailom, pošli mu ju ešte dnes (vydrhnute-ponuka.pdf).\n- Dohodnutú návštevu napíš do projektu, pridám ti ju do kalendára.",
-  "id": "k165"
+  "date": "2026-11-30",
+  "start": "13:00",
+  "end": "15:00",
+  "id": "k218",
+  "title": "Fotky pred a po: interiér Octavie",
+  "desc": "Bez fotiek sú nové profily prázdne.\n- Vyčisti interiér svojej Octavie (vysávač a čistič interiéru stačia). Odfoť ho pred a po z rovnakého uhla a natoč aj krátke video na TikTok a Instagram.\n- Ak sa dá, pridaj ešte auto z rodiny alebo od kamaráta.\n- Fotky ulož do iCloud Drive › Vydrhnute › Marketing › fotky a pridaj ich na Google profil a Facebook."
  },
  {
-  "date": "2026-11-24",
-  "start": "17:00",
-  "end": "17:20",
+  "date": "2026-11-30",
+  "start": "15:00",
+  "end": "15:20",
   "id": "k217",
   "title": "Marketing: inzerát na Bazoši",
   "desc": "Inzerát zadarmo v 2 kategóriách (Služby › Ostatné a Auto-moto › Služby). Text je v iCloud Drive › Vydrhnute › Marketing › mozog-znacky › 05-texty.md (časť Inzerát Bazoš.sk), pridaj fotky pred a po z dnešného čistenia. Hľadajú tam hlavne súkromní ľudia, ktorí chcú tepovanie."
  },
  {
-  "date": "2026-11-25",
-  "start": "10:00",
-  "end": "12:00",
-  "title": "Návštevy alebo dovolávanie",
-  "desc": "Choď na návštevy dohodnuté z hovorov.\nAk žiadnu nemáš, zavolaj firmám, ktoré nedvíhali alebo chceli zavolať neskôr (stĺpec Dátum ďalšieho kroku).",
-  "id": "k166"
+  "date": "2026-12-01",
+  "start": "09:00",
+  "end": "10:30",
+  "title": "Hovory 11 až 20",
+  "desc": "10 hovorov podľa scenára (Vydrhnute/predaj/scenar-telefonat-univerzalny.pdf).\n- Cieľ hovoru je dohodnúť krátku návštevu, nie predať.\n- Hneď na začiatku sa opýtaj: „Kedy máte autá v areáli?“\n- Ponúkni najprv interiér kabín (45 €, s tepovaním 70 €) a dodávok (30 €). Exteriér až od marca.\n- Čísla, poradie a stĺpce na zaškrtávanie: tabulka-firiem.xlsx, hárok „Hovory 24. 11.“.\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.\n- Ak ti dôjdu firmy zo zoznamu, volaj znova tým, čo nedvíhali, a doplň nové.",
+  "id": "k164"
  },
  {
-  "date": "2026-11-26",
+  "date": "2026-12-01",
+  "start": "10:45",
+  "end": "11:30",
+  "title": "Po hovoroch: tabuľka a ponuky",
+  "desc": "Hneď po hovoroch:\n- Doplň tabuľku firiem (Stav, Ďalší krok, Dátum ďalšieho kroku).\n- Kto chcel ponuku e-mailom, pošli mu ju ešte dnes (vydrhnute-ponuka.pdf).\n- Dohodnutú návštevu napíš do projektu, pridám ti ju do kalendára.",
+  "id": "k165"
+ },
+ {
+  "date": "2026-12-01",
+  "start": "13:00",
+  "end": "13:15",
+  "id": "k214",
+  "title": "Marketing: WhatsApp Business",
+  "desc": "- Nainštaluj WhatsApp Business s číslom, ktoré dávaš firmám. Do profilu daj logo, krátky popis a oblasť Michalovce a okolie. Ak máš na tom čísle súkromný WhatsApp, Business ho prevezme aj s chatmi.\n- Všetky profily zakladaj na firemný e-mail vydrhnute.sk@gmail.com, nie na súkromný. Doménu vydrhnute.sk kúpime až s webom.\nLogo: iCloud Drive › Vydrhnute › Marketing › logo › v3-canva › profilovka.png"
+ },
+ {
+  "date": "2026-12-01",
+  "start": "13:15",
+  "end": "14:15",
+  "id": "k215",
+  "title": "Marketing: Facebook stránka a Instagram",
+  "desc": "- Facebook: vytvor stránku Vydrhnuté. Text skopíruj z iCloud Drive › Vydrhnute › Marketing › mozog-znacky › 05-texty.md (časť Facebook stránka). Profilovka: profilovka.png, titulka: facebook-titulka.png (oboje v iCloud Drive › Vydrhnute › Marketing › logo › v3-canva).\n- Instagram: firemný účet s rovnakým menom ako všade (napr. vydrhnute.sk, ak je voľné) a prepoj ho s Facebook stránkou, aby si mohol postovať naraz.\n- Uverejni prvý post z 05-texty.md (časť Prvé 3 posty na Facebook).\n- Tón seriózny, o štúdiu nepíš."
+ },
+ {
+  "date": "2026-12-01",
+  "start": "14:15",
+  "end": "14:45",
+  "id": "k216",
+  "title": "Marketing: TikTok",
+  "desc": "- Založ firemný TikTok s rovnakým menom ako Instagram, rovnakou profilovkou a popisom.\n- Prvé video natoč pri čistení (pred a po), stačí 15 sekúnd.\n- TikTok je skôr pre súkromných ľudí a tepovanie. Firmy ťa tam hľadať nebudú, tie získaš hovormi."
+ },
+ {
+  "date": "2026-12-01",
+  "start": "15:00",
+  "end": "15:45",
+  "title": "Profil firmy na Google Maps",
+  "desc": "Založ firemný profil Vydrhnuté na Google Maps: telefón, oblasť pôsobenia (Michalovce a okolie, adresu skry), služby a ceny.\nText: iCloud Drive › Vydrhnute › Marketing › mozog-znacky › 05-texty.md (časť Google profil firmy). Profilovka: iCloud Drive › Vydrhnute › Marketing › logo › v3-canva › profilovka.png.\nGoogle môže chcieť overenie, to trvá aj pár dní. Pomôže, keď si ťa dispečer po hovore vyhľadá.",
+  "id": "k156"
+ },
+ {
+  "date": "2026-12-02",
   "start": "09:00",
   "end": "10:30",
   "title": "Hovory 21 až 30",
-  "desc": "10 hovorov podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Cieľ hovoru je dohodnúť krátku návštevu, nie predať.\n- Hneď na začiatku sa opýtaj: „Kedy máte autá v areáli?“\n- Ponúkni najprv interiér kabín (45 €, s tepovaním 70 €) a dodávok (30 €). Exteriér až od marca.\n- Poradie: stavebné firmy, firmy s dodávkami, autobusy, cestná technika, až potom medzinárodní dopravcovia.\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.\n- Ak ti dôjdu firmy zo zoznamu, volaj znova tým, čo nedvíhali, a doplň nové.",
+  "desc": "10 hovorov podľa scenára (Vydrhnute/predaj/scenar-telefonat-univerzalny.pdf).\n- Cieľ hovoru je dohodnúť krátku návštevu, nie predať.\n- Hneď na začiatku sa opýtaj: „Kedy máte autá v areáli?“\n- Ponúkni najprv interiér kabín (45 €, s tepovaním 70 €) a dodávok (30 €). Exteriér až od marca.\n- Čísla, poradie a stĺpce na zaškrtávanie: tabulka-firiem.xlsx, hárok „Hovory 24. 11.“.\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.\n- Ak ti dôjdu firmy zo zoznamu, volaj znova tým, čo nedvíhali, a doplň nové.",
   "id": "k167"
  },
  {
-  "date": "2026-11-26",
+  "date": "2026-12-02",
   "start": "10:45",
   "end": "11:30",
   "title": "Po hovoroch: tabuľka a ponuky",
@@ -587,15 +579,23 @@
   "id": "k168"
  },
  {
-  "date": "2026-11-27",
+  "date": "2026-12-03",
+  "start": "09:00",
+  "end": "11:00",
+  "title": "Návštevy alebo dovolávanie",
+  "desc": "Choď na návštevy dohodnuté z hovorov.\nAk žiadnu nemáš, zavolaj firmám, ktoré nedvíhali alebo chceli zavolať neskôr (stĺpec Dátum ďalšieho kroku).",
+  "id": "k166"
+ },
+ {
+  "date": "2026-12-04",
   "start": "09:00",
   "end": "09:15",
   "title": "Kontrola tabuľky",
-  "desc": "Kontrola tabuľky (15 min).\n- Spočítaj hovory, záujem, dohodnuté návštevy a skúšky.\n- Pozri, komu treba zavolať znova a kedy.\n- Cieľ do 28. 11.: z 60 hovorov aspoň 3 firmy, ktoré chcú skúšku zadarmo.",
+  "desc": "Kontrola tabuľky (15 min).\n- Spočítaj hovory, záujem, dohodnuté návštevy a skúšky.\n- Pozri, komu treba zavolať znova a kedy.\n- Cieľ do 5. 12.: z prvých 30 hovorov aspoň 3 firmy, ktoré chcú skúšku zadarmo.",
   "id": "k169"
  },
  {
-  "date": "2026-11-27",
+  "date": "2026-12-04",
   "start": "09:30",
   "end": "11:30",
   "title": "Návštevy alebo dovolávanie",
@@ -603,7 +603,7 @@
   "id": "k170"
  },
  {
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "start": "09:00",
   "end": "12:00",
   "title": "Návštevy firiem so záujmom",
@@ -611,23 +611,23 @@
   "id": "k171"
  },
  {
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "start": "13:00",
   "end": "14:00",
   "title": "Rozhodnutie: ide sa ďalej?",
-  "desc": "Rozhodni podľa tabuľky po prvých 30 hovoroch.\n- Aspoň 3 firmy chcú skúšku: do 5. 12. živnosť, poistenie a minimálna výbava, skúšky 7. až 12. 12., prvý platený zákazník do 19. 12. Kalendár je na to pripravený.\n- Menej ako 3: dokonči hovory 31 až 60 (30. 11. až 3. 12.) a rozhodni znova 5. 12. Ak ani potom nie, zmeň ponuku (segment, cenu alebo službu).\n- V oboch prípadoch napíš výsledok do projektu a kalendár podľa neho spresním.",
+  "desc": "Rozhodni podľa tabuľky po prvých 30 hovoroch.\n- Aspoň 3 firmy chcú skúšku: do 12. 12. živnosť, poistenie a minimálna výbava, skúšky 14. až 19. 12., prvý platený zákazník do 30. 12. Kalendár je na to pripravený.\n- Menej ako 3: dokonči hovory 31 až 60 (7. až 10. 12.) a rozhodni znova 12. 12. Ak ani potom nie, zmeň ponuku (segment, cenu alebo službu).\n- V oboch prípadoch napíš výsledok do projektu a kalendár podľa neho spresním.",
   "id": "k172"
  },
  {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "start": "09:00",
   "end": "10:30",
   "title": "Hovory 31 až 40",
-  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 28. 11. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 12. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
+  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 5. 12. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 19. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
   "id": "k173"
  },
  {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "start": "10:45",
   "end": "11:30",
   "title": "Po hovoroch: tabuľka a ponuky",
@@ -635,23 +635,23 @@
   "id": "k174"
  },
  {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "start": "13:00",
   "end": "14:00",
   "title": "Ohlásiť živnosť",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nOhlás živnosť online cez slovensko.sk alebo na Okresnom úrade Michalovce (poplatok 5 až 50 €). Bez živnosti nerob ani skúšky.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nOhlás živnosť online cez slovensko.sk alebo na Okresnom úrade Michalovce (poplatok 5 až 50 €). Bez živnosti nerob ani skúšky.",
   "id": "k175"
  },
  {
-  "date": "2026-12-01",
+  "date": "2026-12-08",
   "start": "09:00",
   "end": "10:30",
   "title": "Hovory 41 až 50",
-  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 28. 11. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 12. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
+  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 5. 12. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 19. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
   "id": "k176"
  },
  {
-  "date": "2026-12-01",
+  "date": "2026-12-08",
   "start": "10:45",
   "end": "11:30",
   "title": "Po hovoroch: tabuľka a ponuky",
@@ -659,39 +659,39 @@
   "id": "k177"
  },
  {
-  "date": "2026-12-01",
+  "date": "2026-12-08",
   "start": "13:00",
   "end": "14:30",
   "title": "Poistenie zodpovednosti",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nPoistenie zodpovednosti, ktoré výslovne kryje škody na vozidlách zákazníka. Vyžiadaj ponuky aspoň od 2 poisťovní (odhad 300 až 800 € ročne). Pred prvou skúškou ho musíš mať.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nPoistenie zodpovednosti, ktoré výslovne kryje škody na vozidlách zákazníka. Vyžiadaj ponuky aspoň od 2 poisťovní (odhad 300 až 800 € ročne). Pred prvou skúškou ho musíš mať.",
   "id": "k178"
  },
  {
-  "date": "2026-12-02",
+  "date": "2026-12-09",
   "start": "10:00",
   "end": "11:00",
   "title": "Stretnutie s účtovníčkou",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nJedno stretnutie s účtovníčkou: odvody študenta, prechod na externé štúdium, zdravotné poistenie, DPH.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nJedno stretnutie s účtovníčkou: odvody študenta, prechod na externé štúdium, zdravotné poistenie, DPH.",
   "id": "k179"
  },
  {
-  "date": "2026-12-02",
+  "date": "2026-12-09",
   "start": "13:00",
   "end": "14:00",
   "title": "Účet a fakturačný program",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nZalož účet na podnikanie a vyber fakturačný program. Priprav vzor faktúry so splatnosťou 14 dní.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nZalož účet na podnikanie a vyber fakturačný program. Priprav vzor faktúry so splatnosťou 14 dní.",
   "id": "k180"
  },
  {
-  "date": "2026-12-03",
+  "date": "2026-12-10",
   "start": "09:00",
   "end": "10:30",
   "title": "Hovory 51 až 60",
-  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 28. 11. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 12. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
+  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 5. 12. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 19. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
   "id": "k181"
  },
  {
-  "date": "2026-12-03",
+  "date": "2026-12-10",
   "start": "10:45",
   "end": "11:30",
   "title": "Po hovoroch: tabuľka a ponuky",
@@ -699,15 +699,15 @@
   "id": "k182"
  },
  {
-  "date": "2026-12-03",
+  "date": "2026-12-10",
   "start": "13:00",
   "end": "14:00",
   "title": "Objednávka na jednu stranu",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nJednostranová objednávka namiesto dlhej zmluvy: rozsah, cena za kus, termíny, splatnosť 14 dní, zodpovednosť za škody.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nJednostranová objednávka namiesto dlhej zmluvy: rozsah, cena za kus, termíny, splatnosť 14 dní, zodpovednosť za škody.",
   "id": "k183"
  },
  {
-  "date": "2026-12-04",
+  "date": "2026-12-11",
   "start": "09:00",
   "end": "09:15",
   "title": "Kontrola tabuľky",
@@ -715,23 +715,23 @@
   "id": "k184"
  },
  {
-  "date": "2026-12-04",
+  "date": "2026-12-11",
   "start": "10:00",
   "end": "12:00",
   "title": "Nákup minimálnej výbavy",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nMinimálna výbava na interiér za okolo 260 až 300 €:\n- Vysávač na mokro aj sucho Kärcher WD 5 (okolo 150 €)\n- Koch Chemie Green Star, Multi Interior Cleaner a Glass Cleaner, po 1 l\n- 2 rozprašovače, 10 mikrovlákien a sada štetcov\n- Predlžovačka 25 m (alebo požičaná), nitrilové rukavice a návleky\nKupuj až po prvej dohodnutej skúške a bločky si odlož.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nMinimálna výbava na interiér za okolo 260 až 300 €:\n- Vysávač na mokro aj sucho Kärcher WD 5 (okolo 150 €)\n- Koch Chemie Green Star, Multi Interior Cleaner a Glass Cleaner, po 1 l\n- 2 rozprašovače, 10 mikrovlákien a sada štetcov\n- Predlžovačka 25 m (alebo požičaná), nitrilové rukavice a návleky\nKupuj až po prvej dohodnutej skúške a bločky si odlož.",
   "id": "k185"
  },
  {
-  "date": "2026-12-05",
+  "date": "2026-12-12",
   "start": "09:00",
   "end": "10:30",
   "title": "Výbava: test na vlastnom aute",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nVyskúšaj výbavu na vlastnej Octavii: vysávanie, plasty, sklá. Stopni čas, nech vieš, ako dlho ti bude trvať kabína.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nVyskúšaj výbavu na vlastnej Octavii: vysávanie, plasty, sklá. Stopni čas, nech vieš, ako dlho ti bude trvať kabína.",
   "id": "k186"
  },
  {
-  "date": "2026-12-05",
+  "date": "2026-12-12",
   "start": "11:00",
   "end": "13:00",
   "title": "Návštevy firiem so záujmom",
@@ -739,15 +739,15 @@
   "id": "k187"
  },
  {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "start": "09:00",
   "end": "10:30",
   "title": "Hovory (10 firiem)",
-  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 28. 11. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 12. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
+  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 5. 12. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 19. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
   "id": "k188"
  },
  {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "start": "10:45",
   "end": "11:30",
   "title": "Po hovoroch: tabuľka a ponuky",
@@ -755,15 +755,15 @@
   "id": "k189"
  },
  {
-  "date": "2026-12-08",
+  "date": "2026-12-15",
   "start": "09:00",
   "end": "10:30",
   "title": "Hovory (10 firiem)",
-  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 28. 11. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 12. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
+  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 5. 12. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 19. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
   "id": "k190"
  },
  {
-  "date": "2026-12-08",
+  "date": "2026-12-15",
   "start": "10:45",
   "end": "11:30",
   "title": "Po hovoroch: tabuľka a ponuky",
@@ -771,31 +771,31 @@
   "id": "k191"
  },
  {
-  "date": "2026-12-08",
+  "date": "2026-12-15",
   "start": "15:00",
   "end": "18:00",
   "title": "Skúška zadarmo 1",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nSkúška zadarmo na 2 vozidlách. Presný čas dohodni so zákazníkom, tento blok je len rezerva.\n- Pred začatím odfoť interiér aj existujúce poškodenia.\n- Stopni čas na každom aute.\n- Po skončení fotky po a podpis dispečera.\n- Fotky odlož do priečinka Vydrhnute.\n- Ponuku pošli do 48 hodín.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nSkúška zadarmo na 2 vozidlách. Presný čas dohodni so zákazníkom, tento blok je len rezerva.\n- Pred začatím odfoť interiér aj existujúce poškodenia.\n- Stopni čas na každom aute.\n- Po skončení fotky po a podpis dispečera.\n- Fotky odlož do priečinka Vydrhnute.\n- Ponuku pošli do 48 hodín.",
   "id": "k192"
  },
  {
-  "date": "2026-12-09",
+  "date": "2026-12-16",
   "start": "10:00",
   "end": "11:00",
   "title": "Ponuka po skúške",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nPonuka do 48 hodín po skúške, e-mailom: cena za kus, návrh pravidelného termínu, fotky pred a po. Pridaj jednostranovú objednávku.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nPonuka do 48 hodín po skúške, e-mailom: cena za kus, návrh pravidelného termínu, fotky pred a po. Pridaj jednostranovú objednávku.",
   "id": "k193"
  },
  {
-  "date": "2026-12-10",
+  "date": "2026-12-17",
   "start": "09:00",
   "end": "10:30",
   "title": "Hovory (10 firiem)",
-  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 28. 11. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 12. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
+  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 5. 12. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 19. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
   "id": "k194"
  },
  {
-  "date": "2026-12-10",
+  "date": "2026-12-17",
   "start": "10:45",
   "end": "11:30",
   "title": "Po hovoroch: tabuľka a ponuky",
@@ -803,47 +803,47 @@
   "id": "k195"
  },
  {
-  "date": "2026-12-10",
+  "date": "2026-12-17",
   "start": "15:00",
   "end": "18:00",
   "title": "Skúška zadarmo 2",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nSkúška zadarmo na 2 vozidlách. Presný čas dohodni so zákazníkom, tento blok je len rezerva.\n- Pred začatím odfoť interiér aj existujúce poškodenia.\n- Stopni čas na každom aute.\n- Po skončení fotky po a podpis dispečera.\n- Fotky odlož do priečinka Vydrhnute.\n- Ponuku pošli do 48 hodín.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nSkúška zadarmo na 2 vozidlách. Presný čas dohodni so zákazníkom, tento blok je len rezerva.\n- Pred začatím odfoť interiér aj existujúce poškodenia.\n- Stopni čas na každom aute.\n- Po skončení fotky po a podpis dispečera.\n- Fotky odlož do priečinka Vydrhnute.\n- Ponuku pošli do 48 hodín.",
   "id": "k196"
  },
  {
-  "date": "2026-12-11",
+  "date": "2026-12-18",
   "start": "09:00",
   "end": "09:15",
   "title": "Kontrola tabuľky",
-  "desc": "Kontrola tabuľky (15 min).\n- Spočítaj hovory, záujem, návštevy, skúšky a zákazníkov.\n- Pozri, komu treba zavolať znova a kedy.\n- Ak si 28. 11. nemal 3 skúšky: vyhodnoť ďalších 60 hovorov. Ak ani teraz nikto nechce skúšku, biznis v tejto podobe nefunguje a stratil si čas, nie peniaze.",
+  "desc": "Kontrola tabuľky (15 min).\n- Spočítaj hovory, záujem, návštevy, skúšky a zákazníkov.\n- Pozri, komu treba zavolať znova a kedy.\n- Ak si 5. 12. nemal 3 skúšky: vyhodnoť ďalších 60 hovorov. Ak ani teraz nikto nechce skúšku, biznis v tejto podobe nefunguje a stratil si čas, nie peniaze.",
   "id": "k197"
  },
  {
-  "date": "2026-12-11",
+  "date": "2026-12-18",
   "start": "10:00",
   "end": "11:00",
   "title": "Ponuka po skúške",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nPonuka do 48 hodín po skúške, e-mailom: cena za kus, návrh pravidelného termínu, fotky pred a po. Pridaj jednostranovú objednávku.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nPonuka do 48 hodín po skúške, e-mailom: cena za kus, návrh pravidelného termínu, fotky pred a po. Pridaj jednostranovú objednávku.",
   "id": "k198"
  },
  {
-  "date": "2026-12-12",
+  "date": "2026-12-19",
   "start": "09:00",
   "end": "12:00",
   "title": "Skúška zadarmo 3",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nSkúška zadarmo na 2 vozidlách. Presný čas dohodni so zákazníkom, tento blok je len rezerva.\n- Pred začatím odfoť interiér aj existujúce poškodenia.\n- Stopni čas na každom aute.\n- Po skončení fotky po a podpis dispečera.\n- Fotky odlož do priečinka Vydrhnute.\n- Ponuku pošli do 48 hodín.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nSkúška zadarmo na 2 vozidlách. Presný čas dohodni so zákazníkom, tento blok je len rezerva.\n- Pred začatím odfoť interiér aj existujúce poškodenia.\n- Stopni čas na každom aute.\n- Po skončení fotky po a podpis dispečera.\n- Fotky odlož do priečinka Vydrhnute.\n- Ponuku pošli do 48 hodín.",
   "id": "k199"
  },
  {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "start": "09:00",
   "end": "10:30",
   "title": "Hovory (10 firiem)",
-  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 28. 11. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 12. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
+  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 5. 12. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 19. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
   "id": "k200"
  },
  {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "start": "10:45",
   "end": "11:30",
   "title": "Po hovoroch: tabuľka a ponuky",
@@ -851,23 +851,23 @@
   "id": "k201"
  },
  {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "start": "13:00",
   "end": "14:00",
   "title": "Ponuka po skúške",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nPonuka do 48 hodín po skúške, e-mailom: cena za kus, návrh pravidelného termínu, fotky pred a po. Pridaj jednostranovú objednávku.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nPonuka do 48 hodín po skúške, e-mailom: cena za kus, návrh pravidelného termínu, fotky pred a po. Pridaj jednostranovú objednávku.",
   "id": "k202"
  },
  {
-  "date": "2026-12-15",
+  "date": "2026-12-22",
   "start": "09:00",
   "end": "10:30",
   "title": "Hovory (10 firiem)",
-  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 28. 11. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 12. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
+  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 5. 12. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 19. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
   "id": "k203"
  },
  {
-  "date": "2026-12-15",
+  "date": "2026-12-22",
   "start": "10:45",
   "end": "11:30",
   "title": "Po hovoroch: tabuľka a ponuky",
@@ -875,31 +875,39 @@
   "id": "k204"
  },
  {
-  "date": "2026-12-16",
+  "date": "2026-12-22",
+  "start": "13:00",
+  "end": "14:30",
+  "title": "Hovory pred sviatkami",
+  "desc": "Zavolaj firmám so záujmom a zákazníkom a dohodni termíny na január.",
+  "id": "k211"
+ },
+ {
+  "date": "2026-12-23",
   "start": "10:00",
   "end": "12:00",
   "title": "Objednávky a pravidelné termíny",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nDohodni pravidelné termíny so zákazníkmi po skúškach a podpíšte objednávky. Cieľ: prvý platený zákazník do 19. 12.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nDohodni pravidelné termíny so zákazníkmi po skúškach a podpíšte objednávky. Cieľ: prvý platený zákazník do 30. 12.",
   "id": "k205"
  },
  {
-  "date": "2026-12-16",
+  "date": "2026-12-23",
   "start": "13:00",
   "end": "15:00",
   "title": "Stránka vydrhnute.sk",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nJednoduchá stránka s fotkami pred a po zo skúšok, cenníkom a telefónom. Doména vydrhnute.sk zatiaľ nie je kúpená, kúp ju až teraz.",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nJednoduchá stránka s fotkami pred a po zo skúšok, cenníkom a telefónom. Doména vydrhnute.sk zatiaľ nie je kúpená, kúp ju až teraz.",
   "id": "k206"
  },
  {
-  "date": "2026-12-17",
+  "date": "2026-12-28",
   "start": "09:00",
   "end": "10:30",
   "title": "Hovory (10 firiem)",
-  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 28. 11. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 12. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
+  "desc": "10 hovorov ďalším firmám podľa scenára (Vydrhnute/predaj/scenar-telefonat-majitel.md).\n- Ak máš od 5. 12. aspoň 3 skúšky, voláš kvôli ďalším zákazníkom.\n- Ak nie, sú to ďalšie hovory s upravenou ponukou (spolu 60 do 19. 12.).\n- Po každom hovore zapíš do tabuľky Stav, Ďalší krok a Dátum ďalšieho kroku.",
   "id": "k207"
  },
  {
-  "date": "2026-12-17",
+  "date": "2026-12-28",
   "start": "10:45",
   "end": "11:30",
   "title": "Po hovoroch: tabuľka a ponuky",
@@ -907,7 +915,7 @@
   "id": "k208"
  },
  {
-  "date": "2026-12-18",
+  "date": "2026-12-29",
   "start": "09:00",
   "end": "09:15",
   "title": "Kontrola tabuľky",
@@ -915,28 +923,20 @@
   "id": "k209"
  },
  {
-  "date": "2026-12-19",
-  "start": "09:00",
-  "end": "13:00",
-  "title": "Prvý platený zákazník (cieľ)",
-  "desc": "Platí, len ak si 28. 11. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nPrvé platené čistenie. Čas uprav podľa dohody so zákazníkom.\n- Fotky pred a po, zoznam ŠPZ a podpis dispečera.\n- Faktúra raz za mesiac, splatnosť 14 dní.",
-  "id": "k210"
- },
- {
-  "date": "2026-12-21",
-  "start": "09:00",
-  "end": "10:30",
-  "title": "Hovory pred sviatkami",
-  "desc": "Zavolaj firmám so záujmom a zákazníkom a dohodni termíny na január.",
-  "id": "k211"
- },
- {
-  "date": "2026-12-22",
+  "date": "2026-12-29",
   "start": "10:00",
   "end": "11:30",
   "title": "Prehľad mesiaca a plán na január",
   "desc": "Čísla za mesiac: hovory, skúšky, zákazníci, tržby, náklady. Čo fungovalo a čo nie.\nNapíš výsledky do projektu, plán na január a február spresníme.",
   "id": "k212"
+ },
+ {
+  "date": "2026-12-30",
+  "start": "09:00",
+  "end": "13:00",
+  "title": "Prvý platený zákazník (cieľ)",
+  "desc": "Platí, len ak si 5. 12. mal aspoň 3 firmy, ktoré chcú skúšku. Inak tento blok preskoč a napíš mi, preplánujem ho.\n\nPrvé platené čistenie. Čas uprav podľa dohody so zákazníkom.\n- Fotky pred a po, zoznam ŠPZ a podpis dispečera.\n- Faktúra raz za mesiac, splatnosť 14 dní.",
+  "id": "k210"
  },
  {
   "date": "2027-02-01",
